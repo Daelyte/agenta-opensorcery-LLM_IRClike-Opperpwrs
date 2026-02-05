@@ -42,7 +42,7 @@ alembic = "^1.13.2"
 numpy = "1.26.3"
 autoevals = "^0.0.83"
 supertokens-python = "^0.26.1"
-protobuf = "^4.25.4"
+protobuf = "^5.29.6"
 litellm ="^1.48.0"
 
 [tool.poetry.group.dev.dependencies]
